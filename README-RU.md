@@ -11,6 +11,7 @@
 2. В [NFC Tools](https://play.google.com/store/apps/details?id=com.wakdev.wdnfc) перейдите в "Запись" -> "Добавить запись" -> "Данные"
 3. В "Тип содержимого:" заполняете следующее: ``text`` / ``html`` и в "Данные:" вставьте содержимое _index.html_
 4. "ОК" и "Писать / **** Байт"
+5. (необязательно) Также можно сжать код с помощью ZLIB, записав _index.html_ с помощью [NFCWriter](https://github.com/tytydraco/NFCWriter) и включенной галочкой "ZLIB Compress"
 
 **Текущий размер (без ZLIB сжатия): 553 байт (по информации из NFC Tools)**
 
