@@ -11,4 +11,4 @@ I always wanted to put my website on a nfc card that have 716 bytes of storage. 
 3. "Content-type:" fill with: ``text`` / ``html`` and in "Data:" paste source code of _index.html_
 4. "OK" and "Write / **** Bytes"
 
-**Current size: 710 bytes (information from NFC Tools)**
+**Current size: 626 bytes (information from NFC Tools)**
