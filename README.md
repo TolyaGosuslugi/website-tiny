@@ -13,6 +13,6 @@ I always wanted to put my website on a nfc card that have 716 bytes of storage. 
 4. "OK" and "Write / **** Bytes"
 5. (optional) You can also compress the code with ZLIB by flashing file using [NFCWriter](https://github.com/tytydraco/NFCWriter) with "ZLIB Compress" on
 
-**Current size (w/o ZLIB): 524 bytes (information from NFC Tools)**
+**Current size (w/o ZLIB): 504 bytes (information from NFC Tools)**
 
-**Current size (w/ ZLIB): 300 bytes (information from NFC Tools)**
+**Current size (w/ ZLIB): 287 bytes (information from NFC Tools)**
