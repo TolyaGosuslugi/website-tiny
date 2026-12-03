@@ -11,7 +11,7 @@ I always wanted to put my website on a nfc card that have 716 bytes of storage. 
 2. In [NFC Tools](https://play.google.com/store/apps/details?id=com.wakdev.wdnfc) go to "Write" -> "Add a record" -> "Data"
 3. "Content-type:" fill with: ``text`` / ``html`` and in "Data:" paste source code of _index.html_
 4. "OK" and "Write / **** Bytes"
-5. (optional) You can also compress the code with ZLIB by flashing file using [NFCWriter](https://github.com/tytydraco/NFCWriter) with "ZLIB Compress" on
+5. (optional) You can also compress the code with ZLIB by flashing file using [NFCWriter](https://github.com/tytydraco/NFCWriter) with "ZLIB Compression" on
 
 **Current size (w/o ZLIB): 495 bytes (information from NFC Tools)**
 
